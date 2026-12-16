@@ -50,3 +50,10 @@ test(function () {
 		new DatabaseDataType('');
 	}, AssertException::class, 'Type cannot be empty.');
 });
+
+
+test(function () {
+	Assert::exception(function () {
+		new DatabaseDataType('INT', [], [10]);
+	}, AssertException::class, 'Option without value must be string.');
+});

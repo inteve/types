@@ -33,6 +33,7 @@
 
 			foreach ($options as $k => $v) {
 				if (is_int($k)) {
+					Assert::string($v, 'Option without value must be string.');
 					$this->options[$v] = NULL;
 
 				} else {
