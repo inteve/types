@@ -54,6 +54,6 @@ test(function () {
 
 test(function () {
 	Assert::exception(function () {
-		new DatabaseDataType('INT', [], [10]);
-	}, AssertException::class, 'Option without value must be string.');
+		new DatabaseDataType('INT', [], [TRUE]);
+	}, AssertException::class, 'Option without value must be string or int.');
 });
